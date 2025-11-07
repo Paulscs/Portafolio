@@ -14,8 +14,8 @@
 		}
 	],
   "hero": {
-    "name": "Your Name",
-    "subtitle": "I'm the Unknown Developer."
+    "name": "Paul Calderon",
+    "subtitle": "I'm a full-stack software developer."
   },
   "about": {
     "title": "About me",
@@ -27,23 +27,23 @@
     "title": "Projects",
     "projects": [
       {
-        "title": "Project 1",
-        "description": "Describe the project being very specific, you can use the Twitter standard: no more than 280 characters: complement the information: the skills learned or reinforced in its realization and how you faced it, prove to be proactive in the search for solutions.",
-        "url": "http://www.example.com/project1",
+        "title": "Nova Flex LED",
+        "description": "A custom-built WooCommerce website engineered for a lighting manufacturer with a vast and highly configurable product catalog. The site combines robust e-commerce functionality with extensive custom development to manage complex product data, multiple variations, and detailed technical specifications. Every element—from the product pages to the downloadable PDF system—was tailored to ensure consistency, scalability, and a seamless user experience for both clients and internal teams.",
+        "url": "https://www.novaflexled.com/",
         "github": "http://www.example.com/github",
         "image": "/placeholder-700x350.png"
       },
       {
-				"title": "Project 2",
-				"description": "Demonstrate in this description the skills of a programmer: such as having commitment, having perseverance and accepting alternative solutions. Remember that being a portfolio you are not selling the project, you are selling yourself, it reflects the resources used: Frameworks, libraries, platforms, etc.",
-				"url": "http://www.example.com/project2",
+				"title": "Caja de Ahorros",
+				"description": "A large-scale corporate WordPress website developed and maintained for one of Panama’s leading financial institutions. I contributed across all aspects of the site — from custom theme development and content architecture to feature implementation and ongoing maintenance. The project involved managing a wide range of content, including cards, loans, financial calculators, and asset catalogs, ensuring consistent performance, accessibility, and alignment with the bank’s brand and regulatory standards.",
+				"url": "https://www.cajadeahorros.com.pa/",
         "github": "http://www.example.com/github",
 				"image": "/placeholder-700x350.png"
 			},
       {
-				"title": "Project 3",
-				"description": "If the project was collaborative, reflect it in this description, that will demonstrate communication and/or leadership skills. Additionally, if you made use of the mastery of a second language, it will reflect on you professionalism.",
-				"url": "http://www.example.com/project3",
+				"title": "Sang Data Red",
+				"description": "A WordPress website developed for a Dominican company specializing in IT infrastructure, networking, and technology solutions. I handled the full development of the site, ensuring a clean structure, responsive design, and easy content management for the client’s service portfolio.",
+				"url": "https://www.sangdatared.com/",
         "github": "http://www.example.com/github",
 				"image": "/placeholder-700x350.png"
 			}
